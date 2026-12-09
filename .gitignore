@@ -22,3 +22,15 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Local environment (only the public Supabase URL and publishable key go in .env)
+.env.local
+.env.*.local
+
+# Android release signing: keep the keystore and its passwords out of git
+android/app/keystore.properties
+*.keystore
+*.jks
+
+# PWA files generated in development
+dev-dist
