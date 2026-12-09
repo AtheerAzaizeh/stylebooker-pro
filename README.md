@@ -1,6 +1,6 @@
 # StyleBooker Pro — Barbershop Booking App
 
-Online appointment booking for a working barbershop. Customers pick a day and a free time slot, confirm with a one-time SMS code, get a reminder the day before, and can cancel by replying to the SMS. The barber manages the calendar from an admin page.
+Online appointment booking for a barbershop, built as a demo project. Customers pick a day and a free time slot, confirm with a one-time SMS code, get a reminder the day before, and can cancel by replying to the SMS. The barber manages the calendar from an admin page.
 
 It runs as a web app, as an installable PWA, and as Android and iOS apps through Capacitor. The interface is in Hebrew, right to left.
 
